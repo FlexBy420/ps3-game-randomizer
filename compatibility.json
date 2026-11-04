@@ -3821,26 +3821,6 @@
             "pr": 19739,
             "network": 0
         },
-        "BLJM60518": {
-            "title": "Biohazard: Revelations - Unveiled Edition",
-            "wiki-id": 2209,
-            "status": "Playable",
-            "date": "2022-02-17",
-            "thread": 197914,
-            "commit": "4be9e0d3963f3c061e73f309cc56f72d6e7d7c8b",
-            "pr": 11539,
-            "network": 0
-        },
-        "NPJB90584": {
-            "title": "Biohazard: Revelations - Unveiled Edition Demo",
-            "wiki-id": 2209,
-            "status": "Playable",
-            "date": "2023-01-31",
-            "thread": 205785,
-            "commit": "c471120a80ec6f12cd4489e1a9be073d7d9c96f2",
-            "pr": 13311,
-            "network": 0
-        },
         "BLES00465": {
             "title": "Bionic Commando",
             "wiki-id": 1317,
@@ -3929,6 +3909,26 @@
             "thread": 205668,
             "commit": "52b67b46fcaab6c0838a44761900065983098f1c",
             "pr": 13283,
+            "network": 0
+        },
+        "BLES00316": {
+            "title": "BioShock",
+            "wiki-id": 588,
+            "status": "Playable",
+            "date": "2026-10-20",
+            "thread": 177494,
+            "commit": "b77d4a520b13a34d14d6680fc57e3375d255aaca",
+            "pr": 19889,
+            "network": 0
+        },
+        "BLUS30166": {
+            "title": "BioShock",
+            "wiki-id": 588,
+            "status": "Playable",
+            "date": "2026-10-20",
+            "thread": 180062,
+            "commit": "b77d4a520b13a34d14d6680fc57e3375d255aaca",
+            "pr": 19889,
             "network": 0
         },
         "BLES00728": {
@@ -10301,6 +10301,46 @@
             "pr": 7911,
             "network": 0
         },
+        "BLES01924": {
+            "title": "Dishonored: Game of the Year Edition",
+            "wiki-id": 1470,
+            "status": "Playable",
+            "date": "2026-10-13",
+            "thread": 182697,
+            "commit": "ce1077893a07011b42085a49ced82c0678828f66",
+            "pr": 19819,
+            "network": 0
+        },
+        "BLES01925": {
+            "title": "Dishonored: Game of the Year Edition",
+            "wiki-id": 1470,
+            "status": "Playable",
+            "date": "2026-10-13",
+            "thread": 197214,
+            "commit": "ce1077893a07011b42085a49ced82c0678828f66",
+            "pr": 19819,
+            "network": 0
+        },
+        "BLJM61114": {
+            "title": "Dishonored: Game of the Year Edition",
+            "wiki-id": 1470,
+            "status": "Playable",
+            "date": "2026-10-13",
+            "thread": 199794,
+            "commit": "ce1077893a07011b42085a49ced82c0678828f66",
+            "pr": 19819,
+            "network": 0
+        },
+        "BLUS41038": {
+            "title": "Dishonored: Game of the Year Edition",
+            "wiki-id": 1470,
+            "status": "Playable",
+            "date": "2026-10-13",
+            "thread": 209715,
+            "commit": "ce1077893a07011b42085a49ced82c0678828f66",
+            "pr": 19819,
+            "network": 0
+        },
         "BLES00414": {
             "title": "Disney Bolt",
             "wiki-id": 1340,
@@ -12321,16 +12361,6 @@
             "pr": 11691,
             "network": 0
         },
-        "BLUS30058": {
-            "title": "Dynasty Warriors: Gundam",
-            "wiki-id": 329,
-            "status": "Playable",
-            "date": "2018-06-17",
-            "thread": 198428,
-            "commit": "af71cf09220d0783e78ce1692ea02a1c6edbec15",
-            "pr": 4766,
-            "network": 0
-        },
         "BLES00528": {
             "title": "Dynasty Warriors: Gundam 2",
             "wiki-id": 1511,
@@ -12705,20 +12735,30 @@
             "title": "echochrome Demo",
             "wiki-id": 220,
             "status": "Playable",
-            "date": "2022-11-08",
+            "date": "2026-10-14",
             "thread": 198932,
-            "commit": "c8620070b9f7fadad0e3659dc31ef19be4ebad76",
-            "pr": 12883,
+            "commit": "ce1077893a07011b42085a49ced82c0678828f66",
+            "pr": 19819,
             "network": 0
         },
         "NPHA80041": {
             "title": "echochrome Demo",
             "wiki-id": 220,
             "status": "Playable",
-            "date": "2022-11-08",
+            "date": "2026-10-14",
             "thread": 205015,
-            "commit": "c8620070b9f7fadad0e3659dc31ef19be4ebad76",
-            "pr": 12883,
+            "commit": "ce1077893a07011b42085a49ced82c0678828f66",
+            "pr": 19819,
+            "network": 0
+        },
+        "NPJA90067": {
+            "title": "echochrome Demo",
+            "wiki-id": 220,
+            "status": "Playable",
+            "date": "2026-10-14",
+            "thread": 209716,
+            "commit": "ce1077893a07011b42085a49ced82c0678828f66",
+            "pr": 19819,
             "network": 0
         },
         "NPUA80473": {
@@ -13291,26 +13331,6 @@
             "pr": 5844,
             "network": 0
         },
-        "BCJS30011": {
-            "title": "Everybody's Golf 5",
-            "wiki-id": 1684,
-            "status": "Playable",
-            "date": "2021-11-06",
-            "thread": 203525,
-            "commit": "88bb26afb4262e6d679c1f87b4026f14fcbd71af",
-            "pr": 11115,
-            "network": 0
-        },
-        "NPJA90024": {
-            "title": "Everybody's Golf 5 Demo",
-            "wiki-id": 1684,
-            "status": "Playable",
-            "date": "2020-02-03",
-            "thread": 178929,
-            "commit": "32df80962632c9158eac3acba2fe63b54de9f296",
-            "pr": 7364,
-            "network": 0
-        },
         "BLJX94003": {
             "title": "Everybody's Golf 5 Demo",
             "wiki-id": 1684,
@@ -13345,20 +13365,60 @@
             "title": "Everybody's Golf: World Tour",
             "wiki-id": 1684,
             "status": "Playable",
-            "date": "2018-06-07",
+            "date": "2021-11-06",
             "thread": 198053,
-            "commit": "dde4a9c6e72016f08fb188dc3902d9e401b2cee8",
-            "pr": 4715,
+            "commit": "88bb26afb4262e6d679c1f87b4026f14fcbd71af",
+            "pr": 11115,
+            "network": 0
+        },
+        "BCJS30011": {
+            "title": "Everybody's Golf 5",
+            "wiki-id": 1684,
+            "status": "Playable",
+            "date": "2021-11-06",
+            "thread": 203525,
+            "commit": "88bb26afb4262e6d679c1f87b4026f14fcbd71af",
+            "pr": 11115,
+            "network": 0
+        },
+        "BCUS98115": {
+            "title": "Hot Shots Golf: Out of Bounds",
+            "wiki-id": 1684,
+            "status": "Playable",
+            "date": "2021-11-06",
+            "thread": 181315,
+            "commit": "88bb26afb4262e6d679c1f87b4026f14fcbd71af",
+            "pr": 11115,
             "network": 0
         },
         "NPEA90023": {
             "title": "Everybody's Golf: World Tour Demo",
             "wiki-id": 1684,
             "status": "Playable",
-            "date": "2017-11-22",
+            "date": "2022-11-10",
             "thread": 178930,
-            "commit": "223f17ac7e8e0b735bdd395805dbc665a59f9352",
-            "pr": 3743,
+            "commit": "c8620070b9f7fadad0e3659dc31ef19be4ebad76",
+            "pr": 12883,
+            "network": 0
+        },
+        "NPJA90024": {
+            "title": "Everybody's Golf 5 Demo",
+            "wiki-id": 1684,
+            "status": "Playable",
+            "date": "2022-11-10",
+            "thread": 178929,
+            "commit": "c8620070b9f7fadad0e3659dc31ef19be4ebad76",
+            "pr": 12883,
+            "network": 0
+        },
+        "NPUA80138": {
+            "title": "Hot Shots Golf: Out of Bounds Demo",
+            "wiki-id": 1684,
+            "status": "Playable",
+            "date": "2022-11-10",
+            "thread": 205034,
+            "commit": "c8620070b9f7fadad0e3659dc31ef19be4ebad76",
+            "pr": 12883,
             "network": 0
         },
         "NPHA80057": {
@@ -17122,13 +17182,13 @@
             "network": 0
         },
         "NPUA80292": {
-            "title": "Gravity Crash Demo",
+            "title": "Gravity Crash",
             "wiki-id": 508,
             "status": "Playable",
-            "date": "2017-10-25",
+            "date": "2020-02-01",
             "thread": 188874,
-            "commit": "9c9495621cd22950bb7bcc3236b249477e1ca220",
-            "pr": 3651,
+            "commit": "32df80962632c9158eac3acba2fe63b54de9f296",
+            "pr": 7364,
             "network": 0
         },
         "BLES01410": {
@@ -17901,6 +17961,16 @@
             "pr": 18129,
             "network": 0
         },
+        "BLUS30058": {
+            "title": "Dynasty Warriors: Gundam",
+            "wiki-id": 329,
+            "status": "Playable",
+            "date": "2026-02-02",
+            "thread": 198428,
+            "commit": "1c08439907753a86ee1628f07d5fcbe86bfdda2f",
+            "pr": 18129,
+            "network": 0
+        },
         "BLJM60300": {
             "title": "Gundam Musou 3",
             "wiki-id": 1512,
@@ -17991,6 +18061,16 @@
             "pr": 2892,
             "network": 0
         },
+        "BLJM60240": {
+            "title": "Hakuouki Junsouroku",
+            "wiki-id": 1640,
+            "status": "Playable",
+            "date": "2017-12-15",
+            "thread": 194666,
+            "commit": "a1fa10ac70446ff5f4e0ba77068752bdbd0549f8",
+            "pr": 3904,
+            "network": 0
+        },
         "BLUS31187": {
             "title": "Hakuoki Stories of the Shinsengumi",
             "wiki-id": 1640,
@@ -17999,16 +18079,6 @@
             "thread": 177446,
             "commit": "a1fa10ac70446ff5f4e0ba77068752bdbd0549f8",
             "pr": 3904,
-            "network": 0
-        },
-        "BLJM60240": {
-            "title": "Hakuouki Junsouroku",
-            "wiki-id": 1640,
-            "status": "Playable",
-            "date": "2017-07-30",
-            "thread": 194666,
-            "commit": null,
-            "pr": null,
             "network": 0
         },
         "BLJM60484": {
@@ -18331,6 +18401,16 @@
             "pr": null,
             "network": 0
         },
+        "NPJB00047": {
+            "title": "Hatsune Miku: Project DIVA Dreamy Theater",
+            "wiki-id": 1047,
+            "status": "Playable",
+            "date": "2026-10-22",
+            "thread": 174609,
+            "commit": "0b0fa082ae552ab77a70de4fc1f70110d165116b",
+            "pr": 19903,
+            "network": 0
+        },
         "NPJB00134": {
             "title": "Hatsune Miku: Project DIVA Dreamy Theater 2nd",
             "wiki-id": 1189,
@@ -18391,34 +18471,44 @@
             "pr": 2333,
             "network": 0
         },
+        "BLAS50723": {
+            "title": "Hatsune Miku: Project DIVA F 2nd",
+            "wiki-id": 1049,
+            "status": "Playable",
+            "date": "2026-10-23",
+            "thread": 209736,
+            "commit": "1f2e2eb953eb87c548f317b16c68850ab9e4b9e1",
+            "pr": 19921,
+            "network": 0
+        },
         "BLES02029": {
             "title": "Hatsune Miku: Project DIVA F 2nd",
             "wiki-id": 1049,
             "status": "Playable",
-            "date": "2021-09-26",
+            "date": "2026-10-23",
             "thread": 203430,
-            "commit": "b217e8384c5804d00bfdd730a41efb98c6dbc341",
-            "pr": 10933,
+            "commit": "1f2e2eb953eb87c548f317b16c68850ab9e4b9e1",
+            "pr": 19921,
             "network": 0
         },
         "BLJM61079": {
             "title": "Hatsune Miku: Project DIVA F 2nd",
             "wiki-id": 1049,
             "status": "Playable",
-            "date": "2021-09-26",
+            "date": "2026-10-23",
             "thread": 196699,
-            "commit": "b217e8384c5804d00bfdd730a41efb98c6dbc341",
-            "pr": 10933,
+            "commit": "1f2e2eb953eb87c548f317b16c68850ab9e4b9e1",
+            "pr": 19921,
             "network": 0
         },
         "BLUS31431": {
             "title": "Hatsune Miku: Project DIVA F 2nd",
             "wiki-id": 1049,
             "status": "Playable",
-            "date": "2021-09-26",
+            "date": "2026-10-23",
             "thread": 174427,
-            "commit": "b217e8384c5804d00bfdd730a41efb98c6dbc341",
-            "pr": 10933,
+            "commit": "1f2e2eb953eb87c548f317b16c68850ab9e4b9e1",
+            "pr": 19921,
             "network": 0
         },
         "NPEB02013": {
@@ -19051,16 +19141,6 @@
             "pr": 11677,
             "network": 0
         },
-        "BCUS98115": {
-            "title": "Hot Shots Golf: Out of Bounds",
-            "wiki-id": 1684,
-            "status": "Playable",
-            "date": "2017-11-20",
-            "thread": 181315,
-            "commit": "5d87ef86b55064ee2522ba67cd83043549661834",
-            "pr": 3744,
-            "network": 0
-        },
         "NPUA80765": {
             "title": "Hot Shots Golf: Out of Bounds - Complete Collection",
             "wiki-id": 1684,
@@ -19069,16 +19149,6 @@
             "thread": 201369,
             "commit": "54da9ac7e57df4cdd9aabcfc0026bb8d01d8ec40",
             "pr": 7423,
-            "network": 0
-        },
-        "NPUA80138": {
-            "title": "Hot Shots Golf: Out of Bounds Demo",
-            "wiki-id": 1684,
-            "status": "Playable",
-            "date": "2022-11-10",
-            "thread": 205034,
-            "commit": "c8620070b9f7fadad0e3659dc31ef19be4ebad76",
-            "pr": 12883,
             "network": 0
         },
         "NPUB31262": {
@@ -20871,24 +20941,24 @@
             "pr": 13964,
             "network": 0
         },
+        "NPEB90233": {
+            "title": "Kane & Lynch 2: Dog Days Demo",
+            "wiki-id": 311,
+            "status": "Playable",
+            "date": "2022-12-12",
+            "thread": 187749,
+            "commit": "45bd0d1f25e6f9c7f6e854f2734caa160ea8bb29",
+            "pr": 13062,
+            "network": 0
+        },
         "NPUB90385": {
-            "title": "Kane & Lynch 2: Dog Days - First Demo",
+            "title": "Kane & Lynch 2: Dog Days Demo",
             "wiki-id": 311,
             "status": "Playable",
             "date": "2022-12-12",
             "thread": 205207,
             "commit": "45bd0d1f25e6f9c7f6e854f2734caa160ea8bb29",
             "pr": 13062,
-            "network": 0
-        },
-        "NPEB90233": {
-            "title": "Kane & Lynch 2: Dog Days Demo",
-            "wiki-id": 311,
-            "status": "Playable",
-            "date": "2017-12-23",
-            "thread": 187749,
-            "commit": "8b31a9448ad049b6446fd4ec338d01991054b3ec",
-            "pr": 3953,
             "network": 0
         },
         "BLES00167": {
@@ -24651,6 +24721,26 @@
             "pr": 7911,
             "network": 0
         },
+        "BLES00546": {
+            "title": "Marvel: Ultimate Alliance 2",
+            "wiki-id": 1864,
+            "status": "Playable",
+            "date": "2026-10-18",
+            "thread": 197428,
+            "commit": "bd179ffd2329f70de6949247aadfc2e7c9f621e1",
+            "pr": 19868,
+            "network": 0
+        },
+        "BLUS30294": {
+            "title": "Marvel: Ultimate Alliance 2",
+            "wiki-id": 1864,
+            "status": "Playable",
+            "date": "2026-10-18",
+            "thread": 183220,
+            "commit": "bd179ffd2329f70de6949247aadfc2e7c9f621e1",
+            "pr": 19868,
+            "network": 0
+        },
         "NPEB01933": {
             "title": "Masquerade: The Baubles of Doom",
             "wiki-id": 1865,
@@ -28221,14 +28311,24 @@
             "pr": 7059,
             "network": 0
         },
+        "BLES00025": {
+            "title": "NBA 2K7",
+            "wiki-id": 2015,
+            "status": "Playable",
+            "date": "2026-10-25",
+            "thread": 209741,
+            "commit": "8b9ee60569753db8406b66d135cce112156172a1",
+            "pr": 19942,
+            "network": 0
+        },
         "BLUS30004": {
             "title": "NBA 2K7",
             "wiki-id": 2015,
             "status": "Playable",
-            "date": "2019-12-03",
+            "date": "2026-10-25",
             "thread": 200352,
-            "commit": "185c067d5b02b571495f9370a95dd9d9ae84cb94",
-            "pr": 7052,
+            "commit": "8b9ee60569753db8406b66d135cce112156172a1",
+            "pr": 19942,
             "network": 0
         },
         "BLES00138": {
@@ -28521,6 +28621,16 @@
             "pr": 13183,
             "network": 0
         },
+        "BLUS30039": {
+            "title": "NCAA Football 08",
+            "wiki-id": 2026,
+            "status": "Playable",
+            "date": "2026-10-25",
+            "thread": 197378,
+            "commit": "8b9ee60569753db8406b66d135cce112156172a1",
+            "pr": 19942,
+            "network": 0
+        },
         "NPUB90038": {
             "title": "NCAA Football 08 Demo",
             "wiki-id": 2026,
@@ -28535,20 +28645,20 @@
             "title": "NCAA Football 09",
             "wiki-id": 2027,
             "status": "Playable",
-            "date": "2019-04-13",
+            "date": "2026-10-25",
             "thread": 200383,
-            "commit": "df3b46a6116b30b0fe16a98be6fcc2bcd7f40183",
-            "pr": 5813,
+            "commit": "8b9ee60569753db8406b66d135cce112156172a1",
+            "pr": 19942,
             "network": 0
         },
         "BLUS30355": {
             "title": "NCAA Football 10",
             "wiki-id": 2028,
             "status": "Playable",
-            "date": "2019-04-14",
+            "date": "2026-10-25",
             "thread": 198144,
-            "commit": "df3b46a6116b30b0fe16a98be6fcc2bcd7f40183",
-            "pr": 5813,
+            "commit": "8b9ee60569753db8406b66d135cce112156172a1",
+            "pr": 19942,
             "network": 0
         },
         "NPUB90254": {
@@ -28565,10 +28675,10 @@
             "title": "NCAA Football 11",
             "wiki-id": 2029,
             "status": "Playable",
-            "date": "2019-09-04",
+            "date": "2026-10-25",
             "thread": 197755,
-            "commit": "aaae437ca327dae4062c97d083cba29e00687af0",
-            "pr": 6480,
+            "commit": "8b9ee60569753db8406b66d135cce112156172a1",
+            "pr": 19942,
             "network": 0
         },
         "NPUB90404": {
@@ -29415,20 +29525,30 @@
             "title": "Ninja Gaiden Sigma",
             "wiki-id": 469,
             "status": "Playable",
-            "date": "2018-03-25",
+            "date": "2026-10-20",
             "thread": 185875,
-            "commit": null,
-            "pr": null,
+            "commit": "b77d4a520b13a34d14d6680fc57e3375d255aaca",
+            "pr": 19889,
+            "network": 0
+        },
+        "BLJS10005": {
+            "title": "Ninja Gaiden Sigma",
+            "wiki-id": 469,
+            "status": "Playable",
+            "date": "2026-10-20",
+            "thread": 209728,
+            "commit": "b77d4a520b13a34d14d6680fc57e3375d255aaca",
+            "pr": 19889,
             "network": 0
         },
         "BLUS30036": {
             "title": "Ninja Gaiden Sigma",
             "wiki-id": 469,
             "status": "Playable",
-            "date": "2018-03-25",
+            "date": "2026-10-20",
             "thread": 188476,
-            "commit": null,
-            "pr": null,
+            "commit": "b77d4a520b13a34d14d6680fc57e3375d255aaca",
+            "pr": 19889,
             "network": 0
         },
         "NPUB30851": {
@@ -33771,6 +33891,26 @@
             "pr": 3921,
             "network": 0
         },
+        "NPUB90494": {
+            "title": "Red Faction: Battlegrounds Beta",
+            "wiki-id": 2193,
+            "status": "Playable",
+            "date": "2026-10-20",
+            "thread": 209724,
+            "commit": "58317c9350983d71f18df2b0a346433161d6b13c",
+            "pr": 19873,
+            "network": 0
+        },
+        "NPUB90552": {
+            "title": "Red Faction: Battlegrounds Demo",
+            "wiki-id": 2193,
+            "status": "Playable",
+            "date": "2026-10-20",
+            "thread": 209725,
+            "commit": "58317c9350983d71f18df2b0a346433161d6b13c",
+            "pr": 19873,
+            "network": 0
+        },
         "NPEB90146": {
             "title": "Red Faction: Guerrilla Demo",
             "wiki-id": 2194,
@@ -34025,20 +34165,30 @@
             "title": "Resident Evil 5: Gold Edition",
             "wiki-id": 2203,
             "status": "Playable",
-            "date": "2026-10-14",
+            "date": "2026-10-21",
             "thread": 189156,
-            "commit": "eda7621f342672a0d847f5d62fc6d03a724f67c3",
-            "pr": 19796,
+            "commit": "b77d4a520b13a34d14d6680fc57e3375d255aaca",
+            "pr": 19889,
+            "network": 0
+        },
+        "BLJM60199": {
+            "title": "Biohazard 5: Alternative Edition",
+            "wiki-id": 2203,
+            "status": "Playable",
+            "date": "2026-10-21",
+            "thread": 198164,
+            "commit": "b77d4a520b13a34d14d6680fc57e3375d255aaca",
+            "pr": 19889,
             "network": 0
         },
         "BLUS30491": {
             "title": "Resident Evil 5: Gold Edition",
             "wiki-id": 2203,
             "status": "Playable",
-            "date": "2026-10-14",
+            "date": "2026-10-21",
             "thread": 177973,
-            "commit": "eda7621f342672a0d847f5d62fc6d03a724f67c3",
-            "pr": 19796,
+            "commit": "b77d4a520b13a34d14d6680fc57e3375d255aaca",
+            "pr": 19889,
             "network": 0
         },
         "NPEB00687": {
@@ -34107,6 +34257,16 @@
             "status": "Playable",
             "date": "2024-09-22",
             "thread": 188801,
+            "commit": "02362a480712a18cc3567eea2f9195fa65c4e117",
+            "pr": 16106,
+            "network": 0
+        },
+        "BLJM60518": {
+            "title": "Biohazard: Revelations - Unveiled Edition",
+            "wiki-id": 2209,
+            "status": "Playable",
+            "date": "2024-09-22",
+            "thread": 197914,
             "commit": "02362a480712a18cc3567eea2f9195fa65c4e117",
             "pr": 16106,
             "network": 0
@@ -34217,6 +34377,16 @@
             "status": "Playable",
             "date": "2023-02-24",
             "thread": 206035,
+            "commit": "6b30cdac09e03efa33e9d47a39901a17cd04ae55",
+            "pr": 13431,
+            "network": 0
+        },
+        "NPJB90584": {
+            "title": "Biohazard: Revelations - Unveiled Edition Demo",
+            "wiki-id": 2209,
+            "status": "Playable",
+            "date": "2023-02-24",
+            "thread": 205785,
             "commit": "6b30cdac09e03efa33e9d47a39901a17cd04ae55",
             "pr": 13431,
             "network": 0
@@ -34605,20 +34775,30 @@
             "title": "Ridge Racer 7",
             "wiki-id": 1036,
             "status": "Playable",
-            "date": "2026-10-05",
+            "date": "2026-10-23",
             "thread": 173590,
-            "commit": "a72c4c319b5960ca9ce135c04b0d0cd4c580b075",
-            "pr": 19710,
+            "commit": "1f2e2eb953eb87c548f317b16c68850ab9e4b9e1",
+            "pr": 19921,
+            "network": 0
+        },
+        "BLJS10001": {
+            "title": "Ridge Racer 7",
+            "wiki-id": 1036,
+            "status": "Playable",
+            "date": "2026-10-23",
+            "thread": 209737,
+            "commit": "1f2e2eb953eb87c548f317b16c68850ab9e4b9e1",
+            "pr": 19921,
             "network": 0
         },
         "BLUS30001": {
             "title": "Ridge Racer 7",
             "wiki-id": 1036,
             "status": "Playable",
-            "date": "2026-10-05",
+            "date": "2026-10-23",
             "thread": 200229,
-            "commit": "a72c4c319b5960ca9ce135c04b0d0cd4c580b075",
-            "pr": 19710,
+            "commit": "1f2e2eb953eb87c548f317b16c68850ab9e4b9e1",
+            "pr": 19921,
             "network": 0
         },
         "NPUB30457": {
@@ -35421,6 +35601,16 @@
             "pr": 7287,
             "network": 0
         },
+        "NPJB90573": {
+            "title": "Ryu ga Gotoku 5: Yume, Kanaeshi Mono Demo",
+            "wiki-id": 777,
+            "status": "Playable",
+            "date": "2026-10-17",
+            "thread": 201437,
+            "commit": "64ba740c27be6946074cd91db85be4d48146d768",
+            "pr": 19853,
+            "network": 0
+        },
         "BLJM61149": {
             "title": "Ryu ga Gotoku Ishin!",
             "wiki-id": 773,
@@ -35469,6 +35659,16 @@
             "thread": 198039,
             "commit": "653a4ef0df475d387ed16db02b95a106e5b94410",
             "pr": 5334,
+            "network": 0
+        },
+        "NPJB90345": {
+            "title": "Ryu ga Gotoku OF THE END Demo",
+            "wiki-id": 778,
+            "status": "Playable",
+            "date": "2026-10-17",
+            "thread": 209689,
+            "commit": "80603d9c5eeef73dca3bd59b77af45add041e793",
+            "pr": 19826,
             "network": 0
         },
         "BLAS50796": {
@@ -36265,30 +36465,10 @@
             "title": "SEGA Rally Demo",
             "wiki-id": 2305,
             "status": "Playable",
-            "date": "2023-01-06",
+            "date": "2023-02-04",
             "thread": 205383,
-            "commit": "310fa7127d4e6aeaac85f9d4f9efb3635b5d9861",
-            "pr": 13150,
-            "network": 0
-        },
-        "NPUB30375": {
-            "title": "SEGA Rally Online Arcade",
-            "wiki-id": 2306,
-            "status": "Playable",
-            "date": "2020-12-14",
-            "thread": 197979,
-            "commit": "e5603fec1e3cf6647bceed251a34c36d38f8046e",
-            "pr": 9398,
-            "network": 0
-        },
-        "BLUS30068": {
-            "title": "SEGA Rally Revo",
-            "wiki-id": 2305,
-            "status": "Playable",
-            "date": "2026-08-20",
-            "thread": 209632,
-            "commit": "e5e280cd3f669b01da3e866e06ecd491c8eb6daf",
-            "pr": 19266,
+            "commit": "37b46df7385deb1f8cd720fe466330ad13a53ee1",
+            "pr": 13346,
             "network": 0
         },
         "NPHB00014": {
@@ -36319,6 +36499,26 @@
             "thread": 204584,
             "commit": "37b46df7385deb1f8cd720fe466330ad13a53ee1",
             "pr": 13346,
+            "network": 0
+        },
+        "NPUB30375": {
+            "title": "SEGA Rally Online Arcade",
+            "wiki-id": 2306,
+            "status": "Playable",
+            "date": "2020-12-14",
+            "thread": 197979,
+            "commit": "e5603fec1e3cf6647bceed251a34c36d38f8046e",
+            "pr": 9398,
+            "network": 0
+        },
+        "BLUS30068": {
+            "title": "SEGA Rally Revo",
+            "wiki-id": 2305,
+            "status": "Playable",
+            "date": "2026-08-20",
+            "thread": 209632,
+            "commit": "e5e280cd3f669b01da3e866e06ecd491c8eb6daf",
+            "pr": 19266,
             "network": 0
         },
         "BLES00232": {
@@ -39345,20 +39545,30 @@
             "title": "SoulCalibur IV",
             "wiki-id": 942,
             "status": "Playable",
-            "date": "2018-10-08",
+            "date": "2026-10-23",
             "thread": 185030,
-            "commit": "83b6c98563ef161e0a2173ffbca6251182750119",
-            "pr": 5229,
+            "commit": "0dec46b12e856756ba04271207a99a1de2208720",
+            "pr": 19902,
+            "network": 0
+        },
+        "BLJS10026": {
+            "title": "SoulCalibur IV",
+            "wiki-id": 942,
+            "status": "Playable",
+            "date": "2026-10-23",
+            "thread": 209733,
+            "commit": "0dec46b12e856756ba04271207a99a1de2208720",
+            "pr": 19902,
             "network": 0
         },
         "BLUS30160": {
             "title": "SoulCalibur IV",
             "wiki-id": 942,
             "status": "Playable",
-            "date": "2018-10-08",
+            "date": "2026-10-23",
             "thread": 174712,
-            "commit": "83b6c98563ef161e0a2173ffbca6251182750119",
-            "pr": 5229,
+            "commit": "0dec46b12e856756ba04271207a99a1de2208720",
+            "pr": 19902,
             "network": 0
         },
         "NPEB90099": {
@@ -39391,6 +39601,36 @@
             "pr": 12932,
             "network": 0
         },
+        "BLES01250": {
+            "title": "SoulCalibur V",
+            "wiki-id": 934,
+            "status": "Playable",
+            "date": "2026-10-23",
+            "thread": 197648,
+            "commit": "0dec46b12e856756ba04271207a99a1de2208720",
+            "pr": 19902,
+            "network": 0
+        },
+        "BLJS10115": {
+            "title": "SoulCalibur V",
+            "wiki-id": 934,
+            "status": "Playable",
+            "date": "2026-10-23",
+            "thread": 209734,
+            "commit": "0dec46b12e856756ba04271207a99a1de2208720",
+            "pr": 19902,
+            "network": 0
+        },
+        "BLUS30736": {
+            "title": "SoulCalibur V",
+            "wiki-id": 934,
+            "status": "Playable",
+            "date": "2026-10-23",
+            "thread": 179658,
+            "commit": "0dec46b12e856756ba04271207a99a1de2208720",
+            "pr": 19902,
+            "network": 0
+        },
         "NPEB01363": {
             "title": "SoulCalibur V",
             "wiki-id": 934,
@@ -39399,26 +39639,6 @@
             "thread": 192808,
             "commit": "488928eca21634f0908316a328e23319c2091e14",
             "pr": 5298,
-            "network": 0
-        },
-        "BLES01250": {
-            "title": "SoulCalibur V",
-            "wiki-id": 934,
-            "status": "Playable",
-            "date": "2018-09-06",
-            "thread": 197648,
-            "commit": "66610a28af4fb27a1af34a2aa3fcc97ce98c6de0",
-            "pr": 5086,
-            "network": 0
-        },
-        "BLUS30736": {
-            "title": "SoulCalibur V",
-            "wiki-id": 934,
-            "status": "Playable",
-            "date": "2018-09-06",
-            "thread": 179658,
-            "commit": "66610a28af4fb27a1af34a2aa3fcc97ce98c6de0",
-            "pr": 5086,
             "network": 0
         },
         "NPEA00289": {
@@ -42781,6 +43001,26 @@
             "pr": 13064,
             "network": 0
         },
+        "NPEB00923": {
+            "title": "The Expendables 2 Videogame",
+            "wiki-id": 2586,
+            "status": "Playable",
+            "date": "2026-10-23",
+            "thread": 179554,
+            "commit": "d9efc6e83eebf6f8cb495b82400f0e349a40e2c0",
+            "pr": 19904,
+            "network": 0
+        },
+        "NPUB30718": {
+            "title": "The Expendables 2 Videogame",
+            "wiki-id": 2586,
+            "status": "Playable",
+            "date": "2026-10-23",
+            "thread": 196872,
+            "commit": "d9efc6e83eebf6f8cb495b82400f0e349a40e2c0",
+            "pr": 19904,
+            "network": 0
+        },
         "BCES00007": {
             "title": "The Eye of Judgment",
             "wiki-id": 2587,
@@ -43795,30 +44035,60 @@
             "title": "The Lord of the Rings: War in the North",
             "wiki-id": 2621,
             "status": "Playable",
-            "date": "2023-06-18",
+            "date": "2026-10-20",
             "thread": 182467,
-            "commit": "e2bced978e21d4278cdf709fed35b8923a97ef90",
-            "pr": 14006,
+            "commit": "bd179ffd2329f70de6949247aadfc2e7c9f621e1",
+            "pr": 19868,
+            "network": 0
+        },
+        "BLJM60406": {
+            "title": "Lord of the Rings: War in the North",
+            "wiki-id": 2621,
+            "status": "Playable",
+            "date": "2026-10-20",
+            "thread": 209727,
+            "commit": "bd179ffd2329f70de6949247aadfc2e7c9f621e1",
+            "pr": 19868,
             "network": 0
         },
         "BLKS20321": {
             "title": "The Lord of the Rings: War in the North",
             "wiki-id": 2621,
             "status": "Playable",
-            "date": "2023-06-18",
+            "date": "2026-10-20",
             "thread": 203739,
-            "commit": "e2bced978e21d4278cdf709fed35b8923a97ef90",
-            "pr": 14006,
+            "commit": "bd179ffd2329f70de6949247aadfc2e7c9f621e1",
+            "pr": 19868,
             "network": 0
         },
         "BLUS30421": {
             "title": "The Lord of the Rings: War in the North",
             "wiki-id": 2621,
             "status": "Playable",
-            "date": "2023-06-18",
+            "date": "2026-10-20",
             "thread": 206380,
-            "commit": "e2bced978e21d4278cdf709fed35b8923a97ef90",
-            "pr": 14006,
+            "commit": "bd179ffd2329f70de6949247aadfc2e7c9f621e1",
+            "pr": 19868,
+            "network": 0
+        },
+        "NPEB01267": {
+            "title": "The Lord of the Rings: War in the North",
+            "wiki-id": 2621,
+            "status": "Playable",
+            "date": "2026-10-20",
+            "thread": 203543,
+            "commit": "3284e84abaac91516b180413136373ff6af58b5b",
+            "pr": 19888,
+            "network": 0
+        },
+        "NPUB31111": {
+            "title": "The Lord of the Rings: War in the North",
+            "wiki-id": 2621,
+            "status": "Playable",
+            "date": "2026-10-20",
+            "thread": 209729,
+            "commit": "3284e84abaac91516b180413136373ff6af58b5b",
+            "pr": 19888,
             "network": 0
         },
         "BLES00153": {
@@ -43919,6 +44189,56 @@
             "thread": 201313,
             "commit": "7f4e546f1910756ca6e30bd23521ce3083541696",
             "pr": 7374,
+            "network": 0
+        },
+        "BCES00463": {
+            "title": "The Shoot",
+            "wiki-id": 2628,
+            "status": "Playable",
+            "date": "2026-10-18",
+            "thread": 188282,
+            "commit": "2348d8c37cb60314d7b1b1dc116d7cc8868fcd28",
+            "pr": 19867,
+            "network": 0
+        },
+        "BCUS98222": {
+            "title": "The Shoot",
+            "wiki-id": 2628,
+            "status": "Playable",
+            "date": "2026-10-18",
+            "thread": 200252,
+            "commit": "2348d8c37cb60314d7b1b1dc116d7cc8868fcd28",
+            "pr": 19867,
+            "network": 0
+        },
+        "NPEA90070": {
+            "title": "The Shoot Demo",
+            "wiki-id": 2628,
+            "status": "Playable",
+            "date": "2026-10-18",
+            "thread": 205444,
+            "commit": "2348d8c37cb60314d7b1b1dc116d7cc8868fcd28",
+            "pr": 19867,
+            "network": 0
+        },
+        "NPHA80109": {
+            "title": "The Shoot Demo",
+            "wiki-id": 2628,
+            "status": "Playable",
+            "date": "2026-10-18",
+            "thread": 201058,
+            "commit": "2348d8c37cb60314d7b1b1dc116d7cc8868fcd28",
+            "pr": 19867,
+            "network": 0
+        },
+        "NPUA70108": {
+            "title": "The Shoot Demo",
+            "wiki-id": 2628,
+            "status": "Playable",
+            "date": "2026-10-18",
+            "thread": 205843,
+            "commit": "2348d8c37cb60314d7b1b1dc116d7cc8868fcd28",
+            "pr": 19867,
             "network": 0
         },
         "NPEB00727": {
@@ -48291,6 +48611,16 @@
             "pr": 3953,
             "network": 0
         },
+        "BLES00600": {
+            "title": "Winter Sports 2010",
+            "wiki-id": 3808,
+            "status": "Playable",
+            "date": "2026-10-20",
+            "thread": 182648,
+            "commit": "b77d4a520b13a34d14d6680fc57e3375d255aaca",
+            "pr": 19889,
+            "network": 0
+        },
         "NPEB90284": {
             "title": "Winter Sports 2011 Demo",
             "wiki-id": 4608,
@@ -49339,6 +49669,26 @@
             "thread": 197482,
             "commit": "80603d9c5eeef73dca3bd59b77af45add041e793",
             "pr": 19826,
+            "network": 0
+        },
+        "NPEB02034": {
+            "title": "Yakuza: Dead Souls",
+            "wiki-id": 778,
+            "status": "Playable",
+            "date": "2026-10-17",
+            "thread": 209682,
+            "commit": "64ba740c27be6946074cd91db85be4d48146d768",
+            "pr": 19853,
+            "network": 0
+        },
+        "NPUB31509": {
+            "title": "Yakuza: Dead Souls",
+            "wiki-id": 778,
+            "status": "Playable",
+            "date": "2026-10-17",
+            "thread": 202277,
+            "commit": "64ba740c27be6946074cd91db85be4d48146d768",
+            "pr": 19853,
             "network": 0
         },
         "BLJM60033": {
@@ -51011,36 +51361,6 @@
             "pr": 3369,
             "network": 0
         },
-        "BLJM60199": {
-            "title": "Biohazard 5: Alternative Edition",
-            "wiki-id": 2203,
-            "status": "Ingame",
-            "date": "2018-03-01",
-            "thread": 198164,
-            "commit": "f96e9b6ed7c1c57e37bfac269bd92dc2ed197693",
-            "pr": 4223,
-            "network": 0
-        },
-        "BLES00316": {
-            "title": "BioShock",
-            "wiki-id": 588,
-            "status": "Ingame",
-            "date": "2026-05-08",
-            "thread": 177494,
-            "commit": "026297334f28500c8cbf6a5f48f395196700d6d7",
-            "pr": 18686,
-            "network": 0
-        },
-        "BLUS30166": {
-            "title": "BioShock",
-            "wiki-id": 588,
-            "status": "Ingame",
-            "date": "2026-05-08",
-            "thread": 180062,
-            "commit": "026297334f28500c8cbf6a5f48f395196700d6d7",
-            "pr": 18686,
-            "network": 0
-        },
         "NPEB00772": {
             "title": "BioShock",
             "wiki-id": 588,
@@ -51189,6 +51509,26 @@
             "thread": 205587,
             "commit": "6c3b2b938abdd2750d2ca464e651667221ce7658",
             "pr": 13261,
+            "network": 0
+        },
+        "BLES00397": {
+            "title": "Blitz: The League II",
+            "wiki-id": 1331,
+            "status": "Ingame",
+            "date": "2026-10-19",
+            "thread": 203728,
+            "commit": "bd179ffd2329f70de6949247aadfc2e7c9f621e1",
+            "pr": 19868,
+            "network": 0
+        },
+        "BLUS30203": {
+            "title": "Blitz: The League II",
+            "wiki-id": 1331,
+            "status": "Ingame",
+            "date": "2026-10-19",
+            "thread": 181230,
+            "commit": "bd179ffd2329f70de6949247aadfc2e7c9f621e1",
+            "pr": 19868,
             "network": 0
         },
         "BLUS30602": {
@@ -52621,36 +52961,6 @@
             "pr": 4475,
             "network": 0
         },
-        "BLES01924": {
-            "title": "Dishonored: Game of the Year Edition",
-            "wiki-id": 1470,
-            "status": "Ingame",
-            "date": "2018-11-23",
-            "thread": 182697,
-            "commit": "f505ac7b638c36354e40d35dfb9a31edadc44af6",
-            "pr": 5359,
-            "network": 0
-        },
-        "BLES01925": {
-            "title": "Dishonored: Game of the Year Edition",
-            "wiki-id": 1470,
-            "status": "Ingame",
-            "date": "2018-11-23",
-            "thread": 197214,
-            "commit": "f505ac7b638c36354e40d35dfb9a31edadc44af6",
-            "pr": 5359,
-            "network": 0
-        },
-        "BLJM61114": {
-            "title": "Dishonored: Game of the Year Edition",
-            "wiki-id": 1470,
-            "status": "Ingame",
-            "date": "2018-11-23",
-            "thread": 199794,
-            "commit": "f505ac7b638c36354e40d35dfb9a31edadc44af6",
-            "pr": 5359,
-            "network": 0
-        },
         "BLES01842": {
             "title": "Disney Infinity",
             "wiki-id": 1473,
@@ -53891,6 +54201,16 @@
             "pr": 3941,
             "network": 0
         },
+        "BLUS30785": {
+            "title": "Get Up And Dance",
+            "wiki-id": 4468,
+            "status": "Ingame",
+            "date": "2026-10-24",
+            "thread": 209738,
+            "commit": "aa9ebd2f8643d28e592169fffbb76e379c6d7620",
+            "pr": 19784,
+            "network": 0
+        },
         "NPEB00384": {
             "title": "Ghostbusters: Sanctum of Slime",
             "wiki-id": 1602,
@@ -54011,6 +54331,46 @@
             "pr": 18218,
             "network": 0
         },
+        "BCAS25016": {
+            "title": "God of War: Ascension",
+            "wiki-id": 891,
+            "status": "Ingame",
+            "date": "2026-10-21",
+            "thread": 209730,
+            "commit": "4b1a801f5498376f250a2b606bdfe580ff7c5943",
+            "pr": 19892,
+            "network": 0
+        },
+        "BCES01741": {
+            "title": "God of War: Ascension",
+            "wiki-id": 891,
+            "status": "Ingame",
+            "date": "2026-10-21",
+            "thread": 196904,
+            "commit": "4b1a801f5498376f250a2b606bdfe580ff7c5943",
+            "pr": 19892,
+            "network": 0
+        },
+        "BCES01742": {
+            "title": "God of War: Ascension",
+            "wiki-id": 891,
+            "status": "Ingame",
+            "date": "2026-10-21",
+            "thread": 198285,
+            "commit": "4b1a801f5498376f250a2b606bdfe580ff7c5943",
+            "pr": 19892,
+            "network": 0
+        },
+        "BCUS98232": {
+            "title": "God of War: Ascension",
+            "wiki-id": 891,
+            "status": "Ingame",
+            "date": "2026-10-21",
+            "thread": 188996,
+            "commit": "4b1a801f5498376f250a2b606bdfe580ff7c5943",
+            "pr": 19892,
+            "network": 0
+        },
         "NPEA00445": {
             "title": "God of War: Ascension",
             "wiki-id": 891,
@@ -54039,36 +54399,6 @@
             "thread": 200492,
             "commit": "5aced2e44b73101a8d2fb7eaa98ea4253fe2297f",
             "pr": 13304,
-            "network": 0
-        },
-        "BCES01741": {
-            "title": "God of War: Ascension",
-            "wiki-id": 891,
-            "status": "Ingame",
-            "date": "2018-06-03",
-            "thread": 196904,
-            "commit": "dcd7f442fac3b9b45ecaddf5460ecb8f7238df2e",
-            "pr": 4685,
-            "network": 0
-        },
-        "BCES01742": {
-            "title": "God of War: Ascension",
-            "wiki-id": 891,
-            "status": "Ingame",
-            "date": "2018-06-03",
-            "thread": 198285,
-            "commit": "dcd7f442fac3b9b45ecaddf5460ecb8f7238df2e",
-            "pr": 4685,
-            "network": 0
-        },
-        "BCUS98232": {
-            "title": "God of War: Ascension",
-            "wiki-id": 891,
-            "status": "Ingame",
-            "date": "2018-06-03",
-            "thread": 188996,
-            "commit": "dcd7f442fac3b9b45ecaddf5460ecb8f7238df2e",
-            "pr": 4685,
             "network": 0
         },
         "NPEA90123": {
@@ -56101,26 +56431,6 @@
             "pr": 15447,
             "network": 0
         },
-        "BLES00546": {
-            "title": "Marvel: Ultimate Alliance 2",
-            "wiki-id": 1864,
-            "status": "Ingame",
-            "date": "2018-06-06",
-            "thread": 197428,
-            "commit": "dde4a9c6e72016f08fb188dc3902d9e401b2cee8",
-            "pr": 4715,
-            "network": 0
-        },
-        "BLUS30294": {
-            "title": "Marvel: Ultimate Alliance 2",
-            "wiki-id": 1864,
-            "status": "Ingame",
-            "date": "2018-06-06",
-            "thread": 183220,
-            "commit": "dde4a9c6e72016f08fb188dc3902d9e401b2cee8",
-            "pr": 4715,
-            "network": 0
-        },
         "NPEB00503": {
             "title": "Mass Effect 2",
             "wiki-id": 1867,
@@ -57411,24 +57721,14 @@
             "pr": 10917,
             "network": 0
         },
-        "BLUS30039": {
-            "title": "NCAA Football 08",
-            "wiki-id": 2026,
-            "status": "Ingame",
-            "date": "2019-04-13",
-            "thread": 197378,
-            "commit": "df3b46a6116b30b0fe16a98be6fcc2bcd7f40183",
-            "pr": 5813,
-            "network": 0
-        },
         "BLUS30745": {
             "title": "NCAA Football 12",
             "wiki-id": 2030,
             "status": "Ingame",
-            "date": "2019-04-14",
+            "date": "2026-10-26",
             "thread": 198593,
-            "commit": "df3b46a6116b30b0fe16a98be6fcc2bcd7f40183",
-            "pr": 5813,
+            "commit": "8b9ee60569753db8406b66d135cce112156172a1",
+            "pr": 19942,
             "network": 0
         },
         "NPUB90571": {
@@ -57955,10 +58255,20 @@
             "title": "Oddworld: Stranger's Wrath HD",
             "wiki-id": 2073,
             "status": "Ingame",
-            "date": "2019-09-03",
+            "date": "2026-10-24",
             "thread": 200442,
-            "commit": "9dc06cef7fb8482d15483904157fec99a574f786",
-            "pr": 6467,
+            "commit": "dd63e706a41578c5d718091ce1ba3fa349825235",
+            "pr": 19771,
+            "network": 0
+        },
+        "NPUB30554": {
+            "title": "Oddworld: Stranger's Wrath HD",
+            "wiki-id": 2073,
+            "status": "Ingame",
+            "date": "2026-10-24",
+            "thread": 209739,
+            "commit": "dd63e706a41578c5d718091ce1ba3fa349825235",
+            "pr": 19771,
             "network": 0
         },
         "BCED00060": {
@@ -58725,40 +59035,40 @@
             "title": "Ratchet & Clank: A Crack In Time",
             "wiki-id": 883,
             "status": "Ingame",
-            "date": "2026-10-14",
+            "date": "2026-10-23",
             "thread": 174642,
-            "commit": "6d7020d5d40bc3e0f1227f2eebb6a312d953c286",
-            "pr": 19828,
+            "commit": "ac854948e25511cf5f2ff15205d61807fcc095e1",
+            "pr": 17902,
             "network": 0
         },
         "BCES00726": {
             "title": "Ratchet & Clank: A Crack In Time",
             "wiki-id": 883,
             "status": "Ingame",
-            "date": "2026-10-14",
+            "date": "2026-10-23",
             "thread": 200376,
-            "commit": "6d7020d5d40bc3e0f1227f2eebb6a312d953c286",
-            "pr": 19828,
+            "commit": "ac854948e25511cf5f2ff15205d61807fcc095e1",
+            "pr": 17902,
             "network": 0
         },
         "BCES00748": {
             "title": "Ratchet & Clank: A Crack In Time",
             "wiki-id": 883,
             "status": "Ingame",
-            "date": "2026-10-14",
+            "date": "2026-10-23",
             "thread": 208748,
-            "commit": "6d7020d5d40bc3e0f1227f2eebb6a312d953c286",
-            "pr": 19828,
+            "commit": "ac854948e25511cf5f2ff15205d61807fcc095e1",
+            "pr": 17902,
             "network": 0
         },
         "BCUS98124": {
             "title": "Ratchet & Clank Future: A Crack in Time",
             "wiki-id": 883,
             "status": "Ingame",
-            "date": "2026-10-14",
+            "date": "2026-10-23",
             "thread": 189234,
-            "commit": "6d7020d5d40bc3e0f1227f2eebb6a312d953c286",
-            "pr": 19828,
+            "commit": "ac854948e25511cf5f2ff15205d61807fcc095e1",
+            "pr": 17902,
             "network": 0
         },
         "NPEA00453": {
@@ -59355,10 +59665,20 @@
             "title": "Renegade Ops",
             "wiki-id": 2198,
             "status": "Ingame",
-            "date": "2026-10-04",
+            "date": "2026-10-24",
             "thread": 195518,
-            "commit": "c673da45f8adb837d4287e3f5a0704fef7e63c3a",
-            "pr": 19693,
+            "commit": "8271181395f66b0b7f6c6ebbc49525d95b8bd5c6",
+            "pr": 19943,
+            "network": 0
+        },
+        "NPUB30406": {
+            "title": "Renegade Ops",
+            "wiki-id": 2198,
+            "status": "Ingame",
+            "date": "2026-10-24",
+            "thread": 209740,
+            "commit": "8271181395f66b0b7f6c6ebbc49525d95b8bd5c6",
+            "pr": 19943,
             "network": 0
         },
         "BLES01288": {
@@ -59781,16 +60101,6 @@
             "pr": null,
             "network": 0
         },
-        "NPJB90573": {
-            "title": "Ryu ga Gotoku 5: Yume, Kanaeshi Mono Demo",
-            "wiki-id": 777,
-            "status": "Ingame",
-            "date": "2020-02-15",
-            "thread": 201437,
-            "commit": "4018b833ad612c7529b3f4128e07e48373bb3247",
-            "pr": 7488,
-            "network": 0
-        },
         "NPJB00532": {
             "title": "Ryu ga Gotoku Ishin!",
             "wiki-id": 773,
@@ -59799,16 +60109,6 @@
             "thread": 201953,
             "commit": "d47d597b3449f3c3911189a3f0e1cceb05ce9444",
             "pr": 8347,
-            "network": 0
-        },
-        "NPJB90345": {
-            "title": "Ryu ga Gotoku OF THE END Demo",
-            "wiki-id": 778,
-            "status": "Ingame",
-            "date": "2026-10-06",
-            "thread": 209689,
-            "commit": "0850e0ff5cee8442e38f3ef6aa7280142171f611",
-            "pr": 19675,
             "network": 0
         },
         "NPEA00243": {
@@ -60521,6 +60821,16 @@
             "pr": 5813,
             "network": 0
         },
+        "NPEB90499": {
+            "title": "Sniper: Ghost Warrior 2 Demo",
+            "wiki-id": 2405,
+            "status": "Ingame",
+            "date": "2026-10-22",
+            "thread": 205958,
+            "commit": "76d4c45655dd253fa7b766fd0c7845488f99a976",
+            "pr": 19905,
+            "network": 0
+        },
         "BCES00938": {
             "title": "SOCOM: Special Forces",
             "wiki-id": 1072,
@@ -60601,24 +60911,34 @@
             "pr": 17795,
             "network": 0
         },
+        "NPEB00813": {
+            "title": "Sonic Generations",
+            "wiki-id": 2418,
+            "status": "Ingame",
+            "date": "2026-10-18",
+            "thread": 209722,
+            "commit": "1b336f41fa61d4b09737666c531016e11043d390",
+            "pr": 19601,
+            "network": 0
+        },
         "BLES01236": {
             "title": "Sonic Generations",
             "wiki-id": 2418,
             "status": "Ingame",
-            "date": "2018-07-22",
+            "date": "2026-10-31",
             "thread": 182651,
-            "commit": "12b8908a00911a1b0717c3748258d916f9936adb",
-            "pr": 4458,
+            "commit": "cd0c200b9f45427a2a55dc50c99993f2b100a987",
+            "pr": 19918,
             "network": 0
         },
         "BLUS30612": {
             "title": "Sonic Generations",
             "wiki-id": 2418,
             "status": "Ingame",
-            "date": "2018-07-22",
+            "date": "2026-10-31",
             "thread": 196876,
-            "commit": "12b8908a00911a1b0717c3748258d916f9936adb",
-            "pr": 4458,
+            "commit": "cd0c200b9f45427a2a55dc50c99993f2b100a987",
+            "pr": 19918,
             "network": 0
         },
         "NPEB90337": {
@@ -61921,16 +62241,6 @@
             "pr": 14006,
             "network": 0
         },
-        "NPEB01267": {
-            "title": "The Lord of the Rings: War in the North",
-            "wiki-id": 2621,
-            "status": "Ingame",
-            "date": "2021-11-17",
-            "thread": 203543,
-            "commit": "9f35c3f52dec6c36eaf4aec6b5b9736e607f7074",
-            "pr": 11165,
-            "network": 0
-        },
         "BLES00743": {
             "title": "The Saboteur",
             "wiki-id": 2627,
@@ -61959,56 +62269,6 @@
             "thread": 179660,
             "commit": "583ec5d819c4a28d22e1819252d8d8d3d0c02db4",
             "pr": 16811,
-            "network": 0
-        },
-        "BCES00463": {
-            "title": "The Shoot",
-            "wiki-id": 2628,
-            "status": "Ingame",
-            "date": "2026-09-16",
-            "thread": 188282,
-            "commit": "a659805470a64ae8dae94ba06add4ab5d19c7822",
-            "pr": 19500,
-            "network": 0
-        },
-        "BCUS98222": {
-            "title": "The Shoot",
-            "wiki-id": 2628,
-            "status": "Ingame",
-            "date": "2026-09-16",
-            "thread": 200252,
-            "commit": "a659805470a64ae8dae94ba06add4ab5d19c7822",
-            "pr": 19500,
-            "network": 0
-        },
-        "NPEA90070": {
-            "title": "The Shoot Demo",
-            "wiki-id": 2628,
-            "status": "Ingame",
-            "date": "2026-09-16",
-            "thread": 205444,
-            "commit": "a659805470a64ae8dae94ba06add4ab5d19c7822",
-            "pr": 19500,
-            "network": 0
-        },
-        "NPHA80109": {
-            "title": "The Shoot Demo",
-            "wiki-id": 2628,
-            "status": "Ingame",
-            "date": "2026-09-16",
-            "thread": 201058,
-            "commit": "a659805470a64ae8dae94ba06add4ab5d19c7822",
-            "pr": 19500,
-            "network": 0
-        },
-        "NPUA70108": {
-            "title": "The Shoot Demo",
-            "wiki-id": 2628,
-            "status": "Ingame",
-            "date": "2026-09-16",
-            "thread": 205843,
-            "commit": "a659805470a64ae8dae94ba06add4ab5d19c7822",
-            "pr": 19500,
             "network": 0
         },
         "BLES00142": {
@@ -62371,6 +62631,36 @@
             "pr": 5542,
             "network": 0
         },
+        "BLES00928": {
+            "title": "Tom Clancy's H.A.W.X 2",
+            "wiki-id": 2686,
+            "status": "Ingame",
+            "date": "2026-10-19",
+            "thread": 196924,
+            "commit": "1b1b7dea308e8385a636ddf208c77498b01bc061",
+            "pr": 19866,
+            "network": 0
+        },
+        "BLES00929": {
+            "title": "Tom Clancy's H.A.W.X 2",
+            "wiki-id": 2686,
+            "status": "Ingame",
+            "date": "2026-10-19",
+            "thread": 203002,
+            "commit": "1b1b7dea308e8385a636ddf208c77498b01bc061",
+            "pr": 19866,
+            "network": 0
+        },
+        "BLUS30488": {
+            "title": "Tom Clancy's H.A.W.X 2",
+            "wiki-id": 2686,
+            "status": "Ingame",
+            "date": "2026-10-19",
+            "thread": 199879,
+            "commit": "1b1b7dea308e8385a636ddf208c77498b01bc061",
+            "pr": 19866,
+            "network": 0
+        },
         "NPUB30634": {
             "title": "Tom Clancy's H.A.W.X 2",
             "wiki-id": 2686,
@@ -62635,20 +62925,60 @@
             "title": "Transformers: Dark of the Moon",
             "wiki-id": 2714,
             "status": "Ingame",
-            "date": "2019-04-07",
+            "date": "2026-10-18",
             "thread": 179575,
-            "commit": "8dbf2638e2d7b0613444da987e5a072742e4db29",
-            "pr": 5790,
+            "commit": "bd179ffd2329f70de6949247aadfc2e7c9f621e1",
+            "pr": 19868,
             "network": 0
         },
         "BLUS30709": {
             "title": "Transformers: Dark of the Moon",
             "wiki-id": 2714,
             "status": "Ingame",
-            "date": "2019-04-07",
+            "date": "2026-10-18",
             "thread": 188927,
-            "commit": "8dbf2638e2d7b0613444da987e5a072742e4db29",
-            "pr": 5790,
+            "commit": "bd179ffd2329f70de6949247aadfc2e7c9f621e1",
+            "pr": 19868,
+            "network": 0
+        },
+        "BCES00598": {
+            "title": "TV Superstars",
+            "wiki-id": 2736,
+            "status": "Ingame",
+            "date": "2026-10-18",
+            "thread": 188508,
+            "commit": "1b336f41fa61d4b09737666c531016e11043d390",
+            "pr": 19601,
+            "network": 0
+        },
+        "NPEA90066": {
+            "title": "TV Superstars Demo",
+            "wiki-id": 2736,
+            "status": "Ingame",
+            "date": "2026-10-18",
+            "thread": 205824,
+            "commit": "1b336f41fa61d4b09737666c531016e11043d390",
+            "pr": 19601,
+            "network": 0
+        },
+        "NPEA90083": {
+            "title": "TV Superstars Demo",
+            "wiki-id": 2736,
+            "status": "Ingame",
+            "date": "2026-10-18",
+            "thread": 205443,
+            "commit": "1b336f41fa61d4b09737666c531016e11043d390",
+            "pr": 19601,
+            "network": 0
+        },
+        "NPUA70105": {
+            "title": "TV Superstars Demo",
+            "wiki-id": 2736,
+            "status": "Ingame",
+            "date": "2026-10-18",
+            "thread": 205846,
+            "commit": "1b336f41fa61d4b09737666c531016e11043d390",
+            "pr": 19601,
             "network": 0
         },
         "NPEA00362": {
@@ -64011,26 +64341,6 @@
             "pr": 4373,
             "network": 0
         },
-        "NPEB02034": {
-            "title": "Yakuza: Dead Souls",
-            "wiki-id": 778,
-            "status": "Ingame",
-            "date": "2026-10-04",
-            "thread": 209682,
-            "commit": "0850e0ff5cee8442e38f3ef6aa7280142171f611",
-            "pr": 19675,
-            "network": 0
-        },
-        "NPUB31509": {
-            "title": "Yakuza: Dead Souls",
-            "wiki-id": 778,
-            "status": "Ingame",
-            "date": "2026-10-04",
-            "thread": 202277,
-            "commit": "0850e0ff5cee8442e38f3ef6aa7280142171f611",
-            "pr": 19675,
-            "network": 0
-        },
         "BLES01080": {
             "title": "Yoostar 2: In the Movies",
             "wiki-id": 3558,
@@ -64350,26 +64660,6 @@
             "commit": "6186ac024575da588d4cd7bba7bdd9718e90441f",
             "pr": 13374,
             "network": 1
-        },
-        "BLES00397": {
-            "title": "Blitz: The League II",
-            "wiki-id": 1331,
-            "status": "Intro",
-            "date": "2026-08-06",
-            "thread": 203728,
-            "commit": "3d587726a23f514be0e7c3ac43e2db0cf2fe931a",
-            "pr": 19153,
-            "network": 0
-        },
-        "BLUS30203": {
-            "title": "Blitz: The League II",
-            "wiki-id": 1331,
-            "status": "Intro",
-            "date": "2026-08-06",
-            "thread": 181230,
-            "commit": "3d587726a23f514be0e7c3ac43e2db0cf2fe931a",
-            "pr": 19153,
-            "network": 0
         },
         "NPEB90250": {
             "title": "Blur Demo",
@@ -64705,10 +64995,10 @@
             "title": "Disney Infinity 3.0",
             "wiki-id": 1475,
             "status": "Intro",
-            "date": "2019-01-17",
+            "date": "2026-10-24",
             "thread": 199894,
-            "commit": "fc92ae40854d7e9b69af81f3170461807e885de3",
-            "pr": 5435,
+            "commit": "aa9ebd2f8643d28e592169fffbb76e379c6d7620",
+            "pr": 19784,
             "network": 0
         },
         "NPUB31623": {
@@ -64920,16 +65210,6 @@
             "commit": "c471120a80ec6f12cd4489e1a9be073d7d9c96f2",
             "pr": 13311,
             "network": 1
-        },
-        "NPJB00047": {
-            "title": "Hatsune Miku: Project DIVA Dreamy Theater",
-            "wiki-id": 1047,
-            "status": "Intro",
-            "date": "2025-04-07",
-            "thread": 174609,
-            "commit": "f38a61bdb3557b1c728a4cd8ae015686886e2494",
-            "pr": 16998,
-            "network": 0
         },
         "NPEB90317": {
             "title": "Homefront Demo",
@@ -65581,16 +65861,6 @@
             "pr": 7409,
             "network": 1
         },
-        "NPEB90499": {
-            "title": "Sniper: Ghost Warrior 2 Demo",
-            "wiki-id": 2405,
-            "status": "Intro",
-            "date": "2024-04-28",
-            "thread": 205958,
-            "commit": "430b57833d86da2a85c2ed3a66c41e7723551aee",
-            "pr": 15523,
-            "network": 0
-        },
         "NPUA70015": {
             "title": "SOCOM: U.S. Navy SEALs Confrontation Beta",
             "wiki-id": 2410,
@@ -65691,26 +65961,6 @@
             "pr": null,
             "network": 1
         },
-        "NPEB00923": {
-            "title": "The Expendables 2 Videogame",
-            "wiki-id": 2586,
-            "status": "Intro",
-            "date": "2025-04-03",
-            "thread": 179554,
-            "commit": "847f92956faa47fa9f7400bee8ef59864e62c615",
-            "pr": 16984,
-            "network": 0
-        },
-        "NPUB30718": {
-            "title": "The Expendables 2 Videogame",
-            "wiki-id": 2586,
-            "status": "Intro",
-            "date": "2025-04-03",
-            "thread": 196872,
-            "commit": "847f92956faa47fa9f7400bee8ef59864e62c615",
-            "pr": 16984,
-            "network": 0
-        },
         "BCES00874": {
             "title": "The Fight: Lights Out",
             "wiki-id": 2589,
@@ -65770,46 +66020,6 @@
             "commit": "96c6dc01eb7c5f4dc6755f918bc7a8cf0c497867",
             "pr": 13104,
             "network": 1
-        },
-        "BCES00598": {
-            "title": "TV Superstars",
-            "wiki-id": 2736,
-            "status": "Intro",
-            "date": "2022-08-21",
-            "thread": 188508,
-            "commit": "a74d3005f8c505a8e6b239517d0da9b8334752e2",
-            "pr": 12538,
-            "network": 0
-        },
-        "NPEA90066": {
-            "title": "TV Superstars Demo",
-            "wiki-id": 2736,
-            "status": "Intro",
-            "date": "2023-02-03",
-            "thread": 205824,
-            "commit": "d69e345bc07fcb13389498cf56bc83bae8195272",
-            "pr": 13338,
-            "network": 0
-        },
-        "NPEA90083": {
-            "title": "TV Superstars Demo",
-            "wiki-id": 2736,
-            "status": "Intro",
-            "date": "2023-02-03",
-            "thread": 205443,
-            "commit": "d69e345bc07fcb13389498cf56bc83bae8195272",
-            "pr": 13338,
-            "network": 0
-        },
-        "NPUA70105": {
-            "title": "TV Superstars Demo",
-            "wiki-id": 2736,
-            "status": "Intro",
-            "date": "2023-02-03",
-            "thread": 205846,
-            "commit": "d69e345bc07fcb13389498cf56bc83bae8195272",
-            "pr": 13338,
-            "network": 0
         },
         "NPUB90711": {
             "title": "UFC Undisputed 3 Alpha",
@@ -65900,16 +66110,6 @@
             "commit": "966aec7ad766b9793ce707a2a8004ea896ce6b71",
             "pr": 10447,
             "network": 1
-        },
-        "BLES00600": {
-            "title": "Winter Sports 2010",
-            "wiki-id": 3808,
-            "status": "Intro",
-            "date": "2026-08-06",
-            "thread": 182648,
-            "commit": "3d587726a23f514be0e7c3ac43e2db0cf2fe931a",
-            "pr": 19153,
-            "network": 0
         },
         "BCES01866": {
             "title": "Wonderbook: Book of Potions",
@@ -66090,36 +66290,6 @@
             "commit": "d39361705a63f9d00c545730b39e3999653e8724",
             "pr": 15279,
             "network": 1
-        },
-        "BLES00928": {
-            "title": "Tom Clancy's H.A.W.X 2",
-            "wiki-id": 2686,
-            "status": "Loadable",
-            "date": "2026-10-04",
-            "thread": 196924,
-            "commit": "46aee28f85b9cecc8fd0e5dee0c771f9c88cd27a",
-            "pr": 19701,
-            "network": 0
-        },
-        "BLES00929": {
-            "title": "Tom Clancy's H.A.W.X 2",
-            "wiki-id": 2686,
-            "status": "Loadable",
-            "date": "2026-10-04",
-            "thread": 203002,
-            "commit": "46aee28f85b9cecc8fd0e5dee0c771f9c88cd27a",
-            "pr": 19701,
-            "network": 0
-        },
-        "BLUS30488": {
-            "title": "Tom Clancy's H.A.W.X 2",
-            "wiki-id": 2686,
-            "status": "Loadable",
-            "date": "2026-10-04",
-            "thread": 199879,
-            "commit": "46aee28f85b9cecc8fd0e5dee0c771f9c88cd27a",
-            "pr": 19701,
-            "network": 0
         }
     }
 }
