@@ -267,7 +267,7 @@ async function initPicker() {
 
         history.replaceState(null, '', '#' + game.id);
         pickedEl.innerHTML = `
-            <div class="picked-row" style="display:flex; gap:20px; align-items:center;">
+            <div class="picked-row">
                 <img src="${escapeHtml(iconUrl)}" class="game-icon" alt="${escapeHtml(game.title)} icon">
                 <div>
                     <div class="picked-game">${escapeHtml(game.title || 'No title')}</div>
