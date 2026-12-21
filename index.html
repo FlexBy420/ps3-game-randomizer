@@ -39,14 +39,10 @@
     #darkModeToggle {padding:10px 16px; border-radius:10px;}
     .notice {margin-top:10px; font-size:14px; color:#c0392b; min-height:1.2em;}
     .result-actions a {display:inline-block; padding:10px 16px; border-radius:10px; background:#4f46e5; color:#fff; font-weight:700; text-decoration:none; margin:4px;}
-    .picked-row {display:flex; gap:20px; align-items:center;}
-    .picked-row > div {flex:1; min-width:0;}
+    .picked-row {display:flex; flex-direction:column; align-items:center; gap:12px;}
+    .picked-row > div {width:100%; min-width:0;}
+    #picked img.game-icon {width:100%; max-width:320px; height:auto; aspect-ratio:320/176;}
     @media (max-width: 480px) {body {margin:8px;} .container {padding:16px;}}
-    @media (max-width: 640px) {
-      .picked-row {flex-direction:column; gap:12px;}
-      .picked-row > div {width:100%;}
-      #picked img.game-icon {width:100%; max-width:320px; height:auto; aspect-ratio:320/176;}
-    }
     @media (prefers-reduced-motion: reduce) {* {scroll-behavior:auto !important;}}
   </style>
   <noscript><style>.actions, .form-switch, #notice {display:none !important;}</style></noscript>
