@@ -43,12 +43,18 @@
     @media (max-width: 480px) {#picked .picked-row {flex-direction:column;}}
     @media (prefers-reduced-motion: reduce) {* {scroll-behavior:auto !important;}}
   </style>
+  <noscript><style>.actions, .form-switch, #notice {display:none !important;}</style></noscript>
 </head>
 <body>
   <div class="container">
     <h1>PS Triple (RPCS3) Game Randomizer</h1>
     <div class="small">Let javascript choose what to play!</div>
 
+    <noscript>
+      <div class="result" style="color:#c0392b;">
+        This website needs JavaScript to work. Please enable it in your browser.
+      </div>
+    </noscript>
     <div id="statuses" class="statuses"></div>
     <div id="regions" class="statuses"></div>
     <div id="types" class="statuses"></div>
